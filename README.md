@@ -16,3 +16,7 @@ All you have to do is press a keyboard shortcut (Option+Z on Mac, Alt+Z on Windo
 You can then ask it what to play, why you should play it, what your alternatives are, or get an explanation of what just happened. You can do this throughout the entire game, using your AI as a little Belote tutor sitting next to you.
 
 It's a lightweight way to learn the game, understand the strategy behind your moves and gradually become a better player, without having to upload screenshots every time.
+
+
+> **Unofficial:** not affiliated with Ouest-France.
+> **Privacy:** nothing is collected or sent anywhere. The extension only writes to your clipboard, when you press the shortcut or click the icon.
